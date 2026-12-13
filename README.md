@@ -29,8 +29,8 @@ Ririgitriz is a modern pixel-style font created for indie games, UI design, and 
  
 ---
 
-
-![Ririgitriz pixel font, font title preview](./Ririgitriz.png)
-![Ririgitriz all pixel Character set preview](./Fontview1.png)
-![Ririgitriz Crisp pixel font, font title preview](./Ririgitriz_Crisp.png)
-![Ririgitriz Crisp all pixel Character set preview](./Fontview2.png)
+| **Ririgitriz** | **Ririgitriz Crisp** |
+| :---: | :---: |
+| ![Ririgitriz pixel font, font title preview](./Ririgitriz.png) | ![Ririgitriz Crisp pixel font, font title preview](./Ririgitriz_Crisp.png) |
+| ![Ririgitriz all pixel Character set preview](./Fontview1.png) | ![Ririgitriz Crisp all pixel Character set preview](./Fontview2.png) |
+| [**`Ririgitriz.ttf`**](Font/Ririgitriz.ttf) | [**`Ririgitriz-Crisp.ttf`**](Font/Ririgitriz-Crisp.ttf) |
